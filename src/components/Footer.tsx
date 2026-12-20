@@ -1,13 +1,13 @@
 import React from "react";
 import { Github, Linkedin, Zap, Download, ArrowUpRight } from "lucide-react";
-import { SITE } from "@/data/portfolio";
+import { asset, SITE } from "@/data/portfolio";
 
 export default function Footer() {
   return (
     <footer className="relative bg-white text-black pt-20 md:pt-24 pb-10 overflow-hidden border-t-[12px] border-black dot-grid-subtle">
       {/* Subtle monochrome ink splash watermark */}
       <img
-        src="/images/splash.jpg"
+        src={asset("/images/splash.jpg")}
         alt=""
         aria-hidden="true"
         className="pointer-events-none select-none absolute -top-10 -right-10 w-80 md:w-[460px] opacity-15 mix-blend-multiply rotate-12"

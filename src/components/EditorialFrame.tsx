@@ -1,5 +1,5 @@
 import React from "react";
-import { SITE } from "@/data/portfolio";
+import { asset, SITE } from "@/data/portfolio";
 
 interface EditorialFrameProps {
   badge?: string;
@@ -30,7 +30,7 @@ export default function EditorialFrame({
         className={`relative ${aspectClass} w-full overflow-hidden border-[6px] border-black bg-white ${shadowClass}`}
       >
         <img
-          src="/images/hero-emblem.jpg"
+          src={asset("/images/hero-emblem.jpg")}
           alt={SITE.fullName}
           className="h-full w-full object-cover object-center grayscale contrast-110 transition-transform duration-500 group-hover:scale-105"
         />

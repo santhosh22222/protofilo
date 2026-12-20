@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, ExternalLink, FileText, Search, Shield, Zap } from "lucide-react";
-import { COMMITMENTS, PROJECTS, SITE } from "@/data/portfolio";
+import { asset, COMMITMENTS, PROJECTS, SITE } from "@/data/portfolio";
 import TechStackSection from "@/components/TechStackSection";
 import MotionReveal from "@/components/MotionReveal";
 
@@ -20,7 +20,7 @@ export default function HomePage() {
         <div className="relative min-h-[82vh] bg-white text-black border-[7px] border-black dot-grid-subtle overflow-hidden flex items-center">
           {/* Background monochrome ink splash */}
           <img
-            src="/images/splash.jpg"
+            src={asset("/images/splash.jpg")}
             alt=""
             aria-hidden="true"
             className="pointer-events-none select-none absolute bottom-0 right-0 w-[68%] md:w-[54%] max-w-[780px] opacity-25 mix-blend-multiply"
@@ -75,7 +75,7 @@ export default function HomePage() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end mix-blend-multiply">
               <div className="relative w-72 sm:w-96 lg:w-full max-w-[470px] animate-float-slow">
                 <img
-                  src="/images/hero-emblem.jpg"
+                  src={asset("/images/hero-emblem.jpg")}
                   alt="Monochrome engineering monolith illustration"
                   className="w-full h-auto object-contain contrast-110 brightness-105 select-none"
                 />

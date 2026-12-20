@@ -1,3 +1,6 @@
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+export const asset = (path: string) => `${BASE_PATH}${path}`;
+
 export interface Project {
   id: string;
   code: string;
@@ -58,7 +61,7 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/in/donthu-santhosh-a1222432b/",
   ventureUrl: "https://tenlly.in/",
   ventureName: "Tenlly",
-  resumePath: "/Santhosh_Donthu_Resume.pdf",
+  resumePath: asset("/Santhosh_Donthu_Resume.pdf"),
   tagline: "Full-Stack · Mobile · Generative AI",
   footerSummary:
     "Engineering production platforms, real-time backends, and LLM-powered workflows from 0→1.",
@@ -81,7 +84,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "0→1 Startup Architecture & Cross-Platform Delivery",
     tech: ["Django", "PostgreSQL", "Flutter", "Next.js"],
-    image: "/images/tenlly.jpg",
+    image: asset("/images/tenlly.jpg"),
     liveUrl: "https://tenlly.in/",
   },
   {
@@ -100,7 +103,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "Concurrency Control & Real-Time Operations",
     tech: ["DRF", "Channels", "React.js", "Razorpay"],
-    image: "/images/tenlly-ops.jpg",
+    image: asset("/images/tenlly-ops.jpg"),
     liveUrl: "https://tenlly.in/",
   },
   {
@@ -119,7 +122,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "Streaming LLM UX & Multi-Model Orchestration",
     tech: ["Python", "Streamlit", "Groq LLMs", "MongoDB"],
-    image: "/images/interview-prep-ai.jpg",
+    image: asset("/images/interview-prep-ai.jpg"),
     githubUrl: "https://github.com/santhosh22222/Interview-Prep-AI",
   },
   {
@@ -138,7 +141,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "Financial UX & Domain-Scoped AI Assistant",
     tech: ["React", "SQL", "ML", "LLM"],
-    image: "/images/stalkx.jpg",
+    image: asset("/images/stalkx.jpg"),
     githubUrl: "https://github.com/santhosh22222",
   },
   {
@@ -157,7 +160,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "Rapid AI Prototyping & Production Deployment",
     tech: ["Groq API", "React", "MongoDB", "Render"],
-    image: "/images/sourcesys-ai.jpg",
+    image: asset("/images/sourcesys-ai.jpg"),
     githubUrl: "https://github.com/santhosh22222",
   },
   {
@@ -176,7 +179,7 @@ export const PROJECTS: Project[] = [
     ],
     coreFocus: "Sequence Modeling & Classical ML Pipelines",
     tech: ["Python", "ML", "HMM", "OCR"],
-    image: "/images/ocr-hmm.jpg",
+    image: asset("/images/ocr-hmm.jpg"),
     githubUrl: "https://github.com/santhosh22222",
   },
 ];
