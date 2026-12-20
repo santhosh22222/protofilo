@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0c0a09;
+  --surface: #171717;
+  --surface-soft: #1e1e1e;
+  --foreground: #f5f5f4;
+  --foreground-muted: #a1a1a1;
+  --accent: #dc2626;
+  --border: #292524;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-mono-tech {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Signature halftone dot grids */
+.dot-grid-dark {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.16) 1.25px, transparent 1.25px);
+  background-size: 16px 16px;
+}
+
+.dot-grid-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+.dot-grid-subtle {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.09) 1.1px, transparent 1.1px);
+  background-size: 14px 14px;
+}
+
+/* Outlined editorial stroke text */
+.text-outline-black {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #000000;
+}
+
+.text-outline-black-thin {
+  color: transparent;
+  -webkit-text-stroke: 1px #000000;
+}
+
+.text-outline-light {
+  color: transparent;
+  -webkit-text-stroke: 1.25px #f5f5f4;
+}
+
+/* Hover fill transition for outlined titles */
+.outline-fill-black {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #000000;
+  transition: color 0.3s ease;
+}
+
+.group:hover .outline-fill-black,
+.outline-fill-black:hover {
+  color: #000000;
+}
+
+.outline-fill-light {
+  color: transparent;
+  -webkit-text-stroke: 1.25px #f5f5f4;
+  transition: color 0.3s ease;
+}
+
+.group:hover .outline-fill-light,
+.outline-fill-light:hover {
+  color: #f5f5f4;
+}
+
+/* Brutalist shadow helpers */
+.brutal-shadow {
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.brutal-shadow-sm {
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.brutal-shadow-lg {
+  box-shadow: 12px 12px 0px 0px rgba(0, 0, 0, 1);
+}
+
+/* Vertical indicator text */
+.vertical-label {
+  writing-mode: vertical-lr;
+  text-orientation: mixed;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
